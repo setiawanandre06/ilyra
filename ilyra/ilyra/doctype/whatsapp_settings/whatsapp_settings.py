@@ -37,8 +37,10 @@ class WhatsAppSettings(Document):
 			secret = frappe.conf.get("whatsapp_app_secret")
 
 		if not secret:
-			# Don't throw here as this is called during webhook POST; log instead
-			frappe.logger("whatsapp").error(
-				"WhatsApp App Secret is not configured. Please set it in WhatsApp Settings or site_config.json."
+			msg = _("WhatsApp App Secret is not configured. Please set it in WhatsApp Settings or site_config.json.")
+			frappe.logger("whatsapp").error(msg)
+			frappe.throw(
+				msg=msg,
+				title=_("WhatsApp App Secret Missing")
 			)
 		return secret

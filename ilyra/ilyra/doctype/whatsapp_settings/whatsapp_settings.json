@@ -15,17 +15,26 @@
   {
    "fieldname": "webhook_verify_token",
    "fieldtype": "Password",
-   "label": "Webhook Verify Token"
+   "in_list_view": 1,
+   "label": "Webhook Verify Token",
+   "mandatory_depends_on": "enable",
+   "reqd": 1
   },
   {
    "fieldname": "app_id",
    "fieldtype": "Data",
-   "label": "App ID"
+   "in_list_view": 1,
+   "label": "App ID",
+   "mandatory_depends_on": "enable",
+   "reqd": 1
   },
   {
    "fieldname": "app_secret",
    "fieldtype": "Password",
-   "label": "App Secret"
+   "in_list_view": 1,
+   "label": "App Secret",
+   "mandatory_depends_on": "enable",
+   "reqd": 1
   },
   {
    "default": "0",
@@ -43,7 +52,7 @@
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-04-19 12:12:10.664127",
+ "modified": "2026-04-19 12:46:38.840036",
  "modified_by": "Administrator",
  "module": "Ilyra",
  "name": "WhatsApp Settings",
